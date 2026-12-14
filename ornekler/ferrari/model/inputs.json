@@ -1,0 +1,999 @@
+{
+ "sources": [
+  "Ferrari N.V., FY2025 results press release, 10 Feb 2026 (incl. FY2024 comparatives): https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf",
+  "Ferrari N.V., FY2023 results press release, 1 Feb 2024 (incl. FY2022 comparatives): https://cdn.ferrari.com/cms/network/media/pdf/2024_02_01%20-%20Ferrari%20FY%202023%20Results%20Press%20Release.pdf",
+  "Ferrari N.V., Q3/9M 2026 results press release, 3 Nov 2026 (Form 6-K, Ex. 99.1): https://www.sec.gov/Archives/edgar/data/0001648416/000164841626000141/fnvq32026results.htm",
+  "Share price: Yahoo Finance daily chart data RACE.MI (Euronext Milan), close 20 Nov 2026 = €363.10: https://query1.finance.yahoo.com/v8/finance/chart/RACE.MI",
+  "Risk-free rate: ECB euro-area AAA government yield curve, 10-year spot rate, 20 Nov 2026 (series YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y): https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
+  "Beta inputs: Yahoo Finance daily closes RACE.MI (adjusted), ^STOXX (STOXX Europe 600), FTSEMIB.MI; month-end values Oct 2021 – 20 Nov 2026",
+  "Equity risk premium: A. Damodaran, Implied ERP, Jan 2026 update (4.23%): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html ; country risk table (5 Jan 2026): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+  "Ferrari 2025 Capital Markets Day 2030 targets (Form 6-K, 9 Oct 2025): https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm",
+  "Peer multiples and Ferrari consensus: stockanalysis.com statistics / history / forecast pages (S&P Global data), accessed 13 Dec 2026"
+ ],
+ "historical": [
+  {
+   "section": true,
+   "label": "Operations and income statement"
+  },
+  {
+   "label": "Shipments (units)",
+   "key": "ship",
+   "values": [
+    13221,
+    13663,
+    13752,
+    13640,
+    10488,
+    10170
+   ],
+   "src": "[1][2][3] shipments table"
+  },
+  {
+   "label": "Net revenues",
+   "key": "rev",
+   "bold": true,
+   "values": [
+    5095,
+    5970,
+    6677,
+    7146,
+    5344,
+    5682
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "  of which Cars and spare parts",
+   "key": "carrev",
+   "values": [
+    null,
+    null,
+    5728,
+    6005,
+    4522,
+    4771
+   ],
+   "src": "[1][3] revenue split (2022–23 not used)"
+  },
+  {
+   "label": "Cost of sales",
+   "key": "cogs",
+   "values": [
+    2649,
+    2996,
+    3330,
+    3453,
+    2586,
+    2711
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "SG&A",
+   "key": "sga",
+   "values": [
+    428,
+    463,
+    561,
+    642,
+    469,
+    522
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "R&D expensed in P&L (incl. amortisation of capitalised R&D)",
+   "key": "rd",
+   "values": [
+    776,
+    882,
+    894,
+    919,
+    680,
+    714
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Other expenses / (income), net",
+   "key": "oth",
+   "values": [
+    21,
+    18,
+    12,
+    34,
+    20,
+    27
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Result from investments",
+   "key": "inv",
+   "values": [
+    6,
+    6,
+    8,
+    12,
+    8,
+    8
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Operating profit (EBIT)",
+   "key": "ebit",
+   "bold": true,
+   "values": [
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}",
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}",
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}",
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}",
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}",
+    "={c}{rev}-{c}{cogs}-{c}{sga}-{c}{rd}-{c}{oth}+{c}{inv}"
+   ],
+   "src": "calculated; agrees with reported EBIT 1,227 / 1,617 / 1,888 / 2,110 / 1,597 / 1,716"
+  },
+  {
+   "label": "Net financial expenses / (income)",
+   "key": "fin",
+   "values": [
+    49,
+    15,
+    -1,
+    46,
+    34,
+    19
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Profit before taxes",
+   "key": "pbt",
+   "values": [
+    "={c}{ebit}-{c}{fin}",
+    "={c}{ebit}-{c}{fin}",
+    "={c}{ebit}-{c}{fin}",
+    "={c}{ebit}-{c}{fin}",
+    "={c}{ebit}-{c}{fin}",
+    "={c}{ebit}-{c}{fin}"
+   ],
+   "src": "calculated"
+  },
+  {
+   "label": "Income tax expense",
+   "key": "tax",
+   "values": [
+    239,
+    345,
+    363,
+    464,
+    344,
+    390
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Net profit",
+   "key": "np",
+   "bold": true,
+   "values": [
+    "={c}{pbt}-{c}{tax}",
+    "={c}{pbt}-{c}{tax}",
+    "={c}{pbt}-{c}{tax}",
+    "={c}{pbt}-{c}{tax}",
+    "={c}{pbt}-{c}{tax}",
+    "={c}{pbt}-{c}{tax}"
+   ],
+   "src": "calculated; agrees with reported 939 / 1,257 / 1,526 / 1,600 / 1,219 / 1,307"
+  },
+  {
+   "label": "Amortisation and depreciation",
+   "key": "da",
+   "values": [
+    546,
+    662,
+    667,
+    662,
+    475,
+    514
+   ],
+   "src": "[1][2][3] EBITDA reconciliation"
+  },
+  {
+   "label": "EBITDA",
+   "key": "ebitda",
+   "bold": true,
+   "values": [
+    "={c}{ebit}+{c}{da}",
+    "={c}{ebit}+{c}{da}",
+    "={c}{ebit}+{c}{da}",
+    "={c}{ebit}+{c}{da}",
+    "={c}{ebit}+{c}{da}",
+    "={c}{ebit}+{c}{da}"
+   ],
+   "src": "calculated; agrees with reported 1,773 / 2,279 / 2,555 / 2,772 / 2,072 / 2,230"
+  },
+  {
+   "label": "Diluted EPS (€)",
+   "key": "eps",
+   "fmt": "0.00",
+   "values": [
+    5.09,
+    6.9,
+    8.46,
+    8.96,
+    6.82,
+    7.39
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Weighted avg. diluted shares (thousand)",
+   "key": "shs",
+   "values": [
+    183121,
+    181511,
+    179992,
+    178321,
+    178540,
+    176510
+   ],
+   "src": "[1][2][3] EPS tables"
+  },
+  {
+   "section": true,
+   "label": "Cash flow and investment"
+  },
+  {
+   "label": "Cash flow from operating activities",
+   "key": "cfo",
+   "values": [
+    1403,
+    1717,
+    1927,
+    2352,
+    1830,
+    2037
+   ],
+   "src": "[1][2][3] FCF reconciliation"
+  },
+  {
+   "label": "Capital expenditures (PP&E + intangibles)",
+   "key": "capex",
+   "values": [
+    806,
+    869,
+    989,
+    943,
+    693,
+    715
+   ],
+   "src": "[1][2][3] excl. IFRS 16 right-of-use assets"
+  },
+  {
+   "label": "  of which capitalised development costs",
+   "key": "capdev",
+   "values": [
+    416,
+    448,
+    476,
+    421,
+    326,
+    352
+   ],
+   "src": "[1][2][3] Capex and R&D table"
+  },
+  {
+   "label": "Free cash flow (group)",
+   "key": "fcf",
+   "values": [
+    "={c}{cfo}-{c}{capex}",
+    "={c}{cfo}-{c}{capex}",
+    "={c}{cfo}-{c}{capex}",
+    "={c}{cfo}-{c}{capex}",
+    "={c}{cfo}-{c}{capex}",
+    "={c}{cfo}-{c}{capex}"
+   ],
+   "src": "calculated"
+  },
+  {
+   "label": "Free cash flow from financial services",
+   "key": "fsfcf",
+   "values": [
+    -161,
+    -84,
+    -89,
+    -129,
+    -77,
+    -174
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Industrial free cash flow",
+   "key": "ifcf",
+   "bold": true,
+   "values": [
+    "={c}{fcf}-{c}{fsfcf}",
+    "={c}{fcf}-{c}{fsfcf}",
+    "={c}{fcf}-{c}{fsfcf}",
+    "={c}{fcf}-{c}{fsfcf}",
+    "={c}{fcf}-{c}{fsfcf}",
+    "={c}{fcf}-{c}{fsfcf}"
+   ],
+   "src": "calculated; agrees with reported 758 / 932 / 1,027 / 1,538 / 1,214 (re-presented) / 1,496"
+  },
+  {
+   "section": true,
+   "label": "Debt and liquidity (period end)"
+  },
+  {
+   "label": "Total debt (incl. leases)",
+   "key": "debt",
+   "values": [
+    2812,
+    2477,
+    3352,
+    2884,
+    2870,
+    3122
+   ],
+   "src": "[1][2][3] net industrial debt table"
+  },
+  {
+   "label": "  of which IFRS 16 lease liabilities",
+   "key": "lease",
+   "values": [
+    57,
+    73,
+    126,
+    162,
+    169,
+    156
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Cash and cash equivalents",
+   "key": "cash",
+   "values": [
+    1389,
+    1122,
+    1742,
+    1467,
+    1418,
+    1729
+   ],
+   "src": "[1][2][3]"
+  },
+  {
+   "label": "Net debt of financial services",
+   "key": "fsnd",
+   "values": [
+    1216,
+    1256,
+    1430,
+    1385,
+    1336,
+    1612
+   ],
+   "src": "[1][2][3] (US client-financing securitisations, backed by receivables)"
+  },
+  {
+   "label": "Net industrial debt / (cash)",
+   "key": "nid",
+   "bold": true,
+   "values": [
+    "={c}{debt}-{c}{cash}-{c}{fsnd}",
+    "={c}{debt}-{c}{cash}-{c}{fsnd}",
+    "={c}{debt}-{c}{cash}-{c}{fsnd}",
+    "={c}{debt}-{c}{cash}-{c}{fsnd}",
+    "={c}{debt}-{c}{cash}-{c}{fsnd}",
+    "={c}{debt}-{c}{cash}-{c}{fsnd}"
+   ],
+   "src": "calculated; agrees with reported 207 / 99 / 180 / 32 / 116 / (219)"
+  }
+ ],
+ "market": [
+  {
+   "key": "price",
+   "label": "Share price, Euronext Milan close 20 Nov 2026 (€)",
+   "value": 363.1,
+   "fmt": "€#,##0.00",
+   "src": "[4] Yahoo Finance RACE.MI daily close; NYSE line not used to avoid FX translation",
+   "key_assumption": true
+  },
+  {
+   "key": "basic_q3",
+   "label": "Weighted avg. basic shares Q3 2026 (m)",
+   "value": 175.73,
+   "fmt": "#,##0.000",
+   "src": "[3] EPS table"
+  },
+  {
+   "key": "dil_q3",
+   "label": "Weighted avg. diluted shares Q3 2026 (m)",
+   "value": 175.931,
+   "fmt": "#,##0.000",
+   "src": "[3] EPS table"
+  },
+  {
+   "key": "oct_bb",
+   "label": "Shares repurchased 1–30 Oct 2026 (m)",
+   "value": 0.176262,
+   "fmt": "#,##0.000",
+   "src": "[3] subsequent events: 176,262 shares for €61.5m"
+  },
+  {
+   "key": "oct_bb_eur",
+   "label": "Cost of October 2026 repurchases (€m)",
+   "value": 61.5,
+   "fmt": "#,##0.0",
+   "src": "[3] subsequent events"
+  },
+  {
+   "key": "basic_now",
+   "label": "Basic shares outstanding, approx. (m)",
+   "value": "={m:basic_q3}-{m:oct_bb}",
+   "fmt": "#,##0.000",
+   "src": "approximation: Q3 weighted basic count less October buybacks (Nov 1–20 buybacks ignored; value-neutral at roughly market price)"
+  },
+  {
+   "key": "dil_shares",
+   "label": "Diluted shares used (m)",
+   "value": "={m:basic_now}+({m:dil_q3}-{m:basic_q3})",
+   "fmt": "#,##0.000",
+   "bold": true,
+   "src": "adds dilutive share-based awards (diluted − basic Q3 count)"
+  },
+  {
+   "key": "mcap",
+   "label": "Market capitalisation (€m)",
+   "value": "={m:price}*{m:dil_shares}",
+   "bold": true,
+   "src": "calculated"
+  },
+  {
+   "key": "netcash",
+   "label": "Net industrial cash at 30 Sep 2026 (€m)",
+   "value": "=-{h:nid:G}",
+   "src": "link to Historical (reported €219m)"
+  },
+  {
+   "key": "netcash_adj",
+   "label": "Net industrial cash adjusted for October buybacks (€m)",
+   "value": "={m:netcash}-{m:oct_bb_eur}",
+   "bold": true,
+   "src": "consistent with the reduced share count"
+  },
+  {
+   "key": "nci_share",
+   "label": "Non-controlling interests' share of net profit (9M 2026)",
+   "value": 0.00153,
+   "fmt": "0.00%",
+   "src": "[3] net profit 1,307 vs. attributable to owners 1,305 → 2/1,307"
+  },
+  {
+   "key": "nci",
+   "label": "Value of non-controlling interests (€m, approx.)",
+   "value": "={m:nci_share}*{m:mcap}",
+   "src": "approximation: NCI share of profit × market cap"
+  },
+  {
+   "key": "ev",
+   "label": "Enterprise value, industrial (€m)",
+   "value": "={m:mcap}-{m:netcash_adj}+{m:nci}",
+   "bold": true,
+   "src": "financial-services debt excluded (self-funded by receivables), consistent with industrial FCF"
+  },
+  {
+   "key": "eps26",
+   "label": "2026E adj. diluted EPS – company guidance (€, at least)",
+   "value": 9.85,
+   "fmt": "0.00",
+   "src": "[3] upgraded guidance ≥ €9.85"
+  },
+  {
+   "key": "ebitda26",
+   "label": "2026E adj. EBITDA – company guidance (€m, at least)",
+   "value": 3000,
+   "src": "[3] ≥ €3.00bn"
+  },
+  {
+   "key": "ifcf26",
+   "label": "2026E industrial FCF – company guidance (€m, 'up to')",
+   "value": 1650,
+   "src": "[3] up to €1.65bn"
+  },
+  {
+   "key": "pe25",
+   "label": "P/E 2025A",
+   "value": "={m:price}/{h:eps:E}",
+   "fmt": "0.0\"x\"",
+   "src": "calculated"
+  },
+  {
+   "key": "pe26",
+   "label": "P/E 2026E (guidance)",
+   "value": "={m:price}/{m:eps26}",
+   "fmt": "0.0\"x\"",
+   "src": "calculated"
+  },
+  {
+   "key": "evebitda25",
+   "label": "EV/EBITDA 2025A",
+   "value": "={m:ev}/{h:ebitda:E}",
+   "fmt": "0.0\"x\"",
+   "src": "calculated"
+  },
+  {
+   "key": "evebitda26",
+   "label": "EV/EBITDA 2026E (guidance)",
+   "value": "={m:ev}/{m:ebitda26}",
+   "fmt": "0.0\"x\"",
+   "src": "calculated"
+  },
+  {
+   "key": "evsales25",
+   "label": "EV/Sales 2025A",
+   "value": "={m:ev}/{h:rev:E}",
+   "fmt": "0.0\"x\"",
+   "src": "calculated"
+  },
+  {
+   "key": "fcfy",
+   "label": "Industrial FCF yield 2026E (on market cap)",
+   "value": "={m:ifcf26}/{m:mcap}",
+   "fmt": "0.0%",
+   "src": "calculated"
+  },
+  {
+   "key": "ey",
+   "label": "Earnings yield 2026E (1 / P/E)",
+   "value": "=1/{m:pe26}",
+   "fmt": "0.0%",
+   "src": "calculated"
+  }
+ ],
+ "wacc": [
+  {
+   "key": "rf",
+   "label": "Risk-free rate (10y euro AAA spot, 20 Nov 2026)",
+   "value": 0.0336,
+   "src": "[5] ECB yield curve, 3.3608% on 20 Nov 2026; EUR matches Ferrari's reporting currency and cash flows",
+   "key_assumption": true
+  },
+  {
+   "key": "beta",
+   "label": "Equity beta (Blume-adjusted, vs STOXX Europe 600)",
+   "value": "=Beta!$J$10",
+   "fmt": "0.00",
+   "src": "Beta sheet: raw 5y monthly beta 0.88, adjusted 0.92. Industrial net cash → levered ≈ unlevered beta"
+  },
+  {
+   "key": "erp",
+   "label": "Equity risk premium (mature market)",
+   "value": 0.0423,
+   "src": "A. Damodaran, implied ERP at start of 2026 = 4.23% (histimpl.html, Jan 2026 update); his monthly updates bracket the valuation date at 4.20% (1 Oct 2026) and 4.62% (1 Dec 2026) – see Sensitivity. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html",
+   "key_assumption": true
+  },
+  {
+   "key": "crp",
+   "label": "Country risk premium",
+   "value": 0.0,
+   "src": "Revenue is global (EMEA ex-Italy, Americas, APAC); Netherlands/Italy are rated investment grade; no CRP added",
+   "key_assumption": true
+  },
+  {
+   "key": "ke",
+   "label": "Cost of equity = rf + β × ERP + CRP",
+   "value": "={w:rf}+{w:beta}*{w:erp}+{w:crp}",
+   "bold": true,
+   "src": "CAPM (BMA ch. 8–9)"
+  },
+  {
+   "key": "spread",
+   "label": "Credit spread over risk-free (assumption)",
+   "value": 0.008,
+   "src": "Assumption for a strong investment-grade industrial issuer; immaterial because debt weight is ~2%",
+   "key_assumption": true
+  },
+  {
+   "key": "kd",
+   "label": "Pre-tax cost of debt",
+   "value": "={w:rf}+{w:spread}",
+   "src": "calculated"
+  },
+  {
+   "key": "t",
+   "label": "Marginal tax rate for interest shield",
+   "value": 0.24,
+   "src": "Italian IRES statutory rate 24%"
+  },
+  {
+   "key": "gdebt",
+   "label": "Industrial gross debt, approx. (€m)",
+   "value": "=Historical!$G$DEBT-Historical!$G$FSND",
+   "fmt": "#,##0",
+   "src": "total debt less financial-services net debt at 30 Sep 2026 (approximation)"
+  },
+  {
+   "key": "mcap",
+   "label": "Market value of equity (€m)",
+   "value": "={m:mcap}",
+   "fmt": "#,##0",
+   "src": "Market_Data"
+  },
+  {
+   "key": "dv",
+   "label": "Debt / (debt + equity)",
+   "value": "={w:gdebt}/({w:gdebt}+{w:mcap})",
+   "src": "market-value weights"
+  },
+  {
+   "key": "wacc",
+   "label": "WACC",
+   "value": "=(1-{w:dv})*{w:ke}+{w:dv}*{w:kd}*(1-{w:t})",
+   "bold": true,
+   "src": "BMA ch. 19 after-tax WACC. Note: holding gross cash means the asset beta is arguably slightly lower; ignored (conservative)"
+  }
+ ],
+ "assumptions": {
+  "scenarios": [
+   {
+    "name": "Bear",
+    "g": 0.02,
+    "weight": 0.25,
+    "g_why": "Slower long-run growth: brand fatigue / EV transition dilutes pricing power",
+    "w_why": "Judgement",
+    "drivers": [
+     {
+      "key": "growth",
+      "label": "Revenue growth (2026E = guidance level)",
+      "values": [
+       null,
+       0.03,
+       0.03,
+       0.03,
+       0.03,
+       0.03,
+       0.025,
+       0.025,
+       0.025,
+       0.025
+      ],
+      "why": "Price/mix gains fade; China weak; tariffs partly absorbed; 2030 revenue ≈ €8.6bn, below the €9.0bn CMD target"
+     },
+     {
+      "key": "margin",
+      "label": "EBITDA margin",
+      "values": [
+       0.392,
+       0.385,
+       0.38,
+       0.375,
+       0.375,
+       0.375,
+       0.375,
+       0.375,
+       0.375,
+       0.375
+      ],
+      "why": "Margin gives back ~1.7pp (tariffs, EV ramp, brand investment) – back to 2023–24 levels"
+     },
+     {
+      "key": "da",
+      "label": "D&A / revenue",
+      "values": [
+       0.092,
+       0.094,
+       0.096,
+       0.096,
+       0.096,
+       0.095,
+       0.095,
+       0.095,
+       0.095,
+       0.095
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "capex",
+      "label": "Capex / revenue",
+      "values": [
+       0.128,
+       0.125,
+       0.12,
+       0.115,
+       0.11,
+       0.105,
+       0.105,
+       0.105,
+       0.105,
+       0.105
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "nwc",
+      "label": "Increase in NWC / increase in revenue",
+      "values": [
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "tax",
+      "label": "Tax rate on EBIT",
+      "values": [
+       0.23,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24
+      ],
+      "why": "Patent Box benefit lost earlier"
+     }
+    ]
+   },
+   {
+    "name": "Base",
+    "g": 0.025,
+    "weight": 0.5,
+    "g_why": "≈ long-run euro-area nominal growth (2% inflation + ~0.5–1% real); below rf of 3.36% (BMA: g must not exceed economy growth)",
+    "w_why": "Judgement",
+    "drivers": [
+     {
+      "key": "growth",
+      "label": "Revenue growth (2026E = guidance level)",
+      "values": [
+       null,
+       0.055,
+       0.05,
+       0.045,
+       0.045,
+       0.04,
+       0.035,
+       0.035,
+       0.03,
+       0.03
+      ],
+      "why": "2030 revenue ≈ €9.2bn, slightly above the €9.0bn CMD target (Ferrari habitually beats plans); growth fades towards nominal GDP by 2035"
+     },
+     {
+      "key": "margin",
+      "label": "EBITDA margin",
+      "values": [
+       0.392,
+       0.395,
+       0.398,
+       0.4,
+       0.403,
+       0.405,
+       0.405,
+       0.405,
+       0.405,
+       0.405
+      ],
+      "why": "Reaches the CMD target of ≥40% by 2029–30, then flat (mix/personalisation offset by brand and EV costs)"
+     },
+     {
+      "key": "da",
+      "label": "D&A / revenue",
+      "values": [
+       0.092,
+       0.094,
+       0.096,
+       0.096,
+       0.096,
+       0.095,
+       0.095,
+       0.095,
+       0.095,
+       0.095
+      ],
+      "why": "2025: 9.3%; 9M26: 9.0%; guidance flags higher D&A as new models start production"
+     },
+     {
+      "key": "capex",
+      "label": "Capex / revenue",
+      "values": [
+       0.128,
+       0.125,
+       0.12,
+       0.115,
+       0.11,
+       0.105,
+       0.105,
+       0.105,
+       0.105,
+       0.105
+      ],
+      "why": "2023–25 avg 14.2%, 9M26 12.6%; falls as the e-building/EV programme is completed; terminal capex/D&A ≈ 1.1x supports 2.5% growth"
+     },
+     {
+      "key": "nwc",
+      "label": "Increase in NWC / increase in revenue",
+      "values": [
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05
+      ],
+      "why": "Low working capital (client deposits/advances); small investment as sales grow"
+     },
+     {
+      "key": "tax",
+      "label": "Tax rate on EBIT",
+      "values": [
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.24,
+       0.24,
+       0.24,
+       0.24,
+       0.24
+      ],
+      "why": "ETR 22.5% (2025), 23.0% (9M26) with Patent Box; assumed to normalise to 24% statutory IRES from 2031"
+     }
+    ]
+   },
+   {
+    "name": "Bull",
+    "g": 0.03,
+    "weight": 0.25,
+    "g_why": "Luxury brand keeps pricing ahead of inflation for longer",
+    "w_why": "Judgement",
+    "drivers": [
+     {
+      "key": "growth",
+      "label": "Revenue growth (2026E = guidance level)",
+      "values": [
+       null,
+       0.08,
+       0.075,
+       0.07,
+       0.065,
+       0.06,
+       0.055,
+       0.05,
+       0.045,
+       0.04
+      ],
+      "why": "Repeats part of the 2022–25 run (12% CAGR): Luce and F80 lift mix, lifestyle scales; 2030 revenue ≈ €10.1bn"
+     },
+     {
+      "key": "margin",
+      "label": "EBITDA margin",
+      "values": [
+       0.392,
+       0.4,
+       0.408,
+       0.415,
+       0.42,
+       0.42,
+       0.42,
+       0.42,
+       0.42,
+       0.42
+      ],
+      "why": "Operating leverage and personalisation push margin towards Hermès-like 42%"
+     },
+     {
+      "key": "da",
+      "label": "D&A / revenue",
+      "values": [
+       0.092,
+       0.094,
+       0.096,
+       0.096,
+       0.096,
+       0.095,
+       0.095,
+       0.095,
+       0.095,
+       0.095
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "capex",
+      "label": "Capex / revenue",
+      "values": [
+       0.128,
+       0.125,
+       0.12,
+       0.115,
+       0.11,
+       0.105,
+       0.105,
+       0.105,
+       0.105,
+       0.105
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "nwc",
+      "label": "Increase in NWC / increase in revenue",
+      "values": [
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05
+      ],
+      "why": "Same as base"
+     },
+     {
+      "key": "tax",
+      "label": "Tax rate on EBIT",
+      "values": [
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23,
+       0.23
+      ],
+      "why": "Patent Box benefit persists"
+     }
+    ]
+   }
+  ],
+  "common": [
+   {
+    "key": "rev26",
+    "label": "2026E revenue (company guidance, ~)",
+    "value": 7650,
+    "src": "[3] upgraded guidance ~€7.65bn"
+   },
+   {
+    "key": "ifcf26e",
+    "label": "2026E industrial FCF estimate",
+    "value": 1600,
+    "src": "[3] guidance 'up to €1.65bn'; I use €1.60bn (Q4 is seasonally weaker for cash)"
+   },
+   {
+    "key": "stub",
+    "label": "Remaining Q4 2026 industrial FCF (stub)",
+    "value": "={a:ifcf26e}-{h:ifcf:G}",
+    "src": "FY estimate less 9M actual (9M cash is already in the 30 Sep net cash)"
+   }
+  ]
+ }
+}
